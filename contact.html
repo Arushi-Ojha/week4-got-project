@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | The Iron Feast</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">The Iron Feast</div>
+        <ul class="nav-links">
+            <li><a href="index.html">The Keep</a></li>
+            <li><a href="menu.html">The Feast</a></li>
+            <li><a href="contact.html" class="active">Send Raven</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section class="container fade-in">
+        <h1 class="page-title">Send a Raven</h1>
+        <p style="text-align: center; color: #ccc;">Reservations for the Red Keep or Winterfell.</p>
+        
+        <form id="raven-form">
+            <div class="form-group">
+                <label>Lord / Lady Name</label>
+                <input type="text" id="name" placeholder="Jon Snow">
+                <small class="error-msg">A name is required, My Lord.</small>
+            </div>
+            
+            <div class="form-group">
+                <label>Raven Address (Email)</label>
+                <input type="email" id="email" placeholder="jon@nightswatch.com">
+                <small class="error-msg">This raven cannot fly without a valid address.</small>
+            </div>
+
+            <div class="form-group">
+                <label>Scroll Content (Message)</label>
+                <textarea id="message" rows="5" placeholder="Write your message..."></textarea>
+                <small class="error-msg">The scroll is empty.</small>
+            </div>
+
+            <button type="submit" class="cta-btn">Fly Raven</button>
+            <div id="success-msg">The Raven has flown!</div>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Iron Feast. The Night is Dark and Full of Terrors.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
